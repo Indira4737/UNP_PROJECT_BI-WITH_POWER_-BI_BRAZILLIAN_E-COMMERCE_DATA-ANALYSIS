@@ -1,1 +1,7 @@
 # UNP_PROJECT_BI-WITH_POWER_-BI_BRAZILLIAN_E-COMMERCE_DATA-ANALYSIS
+
+I have completed my power BI project in collaboration with UNP. This Power BI dashboard provides a comprehensive analysis of Brazilian e-commerce performance by presenting key business metrics and visual insights. It highlights important KPIs such as total revenue (13.59M), total orders (99K), total customers (99K), average delivery days (12.5), and average review score (4.09). The dashboard includes revenue analysis across product categories, states, and years to identify sales trends and top-performing segments. It also features payment analysis that examines payment value, payment methods, and installment behavior, revealing a strong dependence on credit card transactions. Additionally, the order delivery section evaluates on-time delivery rates, late deliveries, and delivery time by state to assess logistics efficiency. Customer and review analysis provides insights into customer distribution, monthly growth, order status, and review patterns. Interactive filters allow users to explore data dynamically, while the final section highlights key business problems and offers strategic suggestions to improve marketing, payment diversity, customer retention, and delivery performance.
+
+PROJECT PBIX FILE : https://drive.google.com/file/d/1QF2h5RKsJXB8CjO5bUpv01S8mmVVEC9E/view?usp=sharing
+
+PROJECT PDF FILE : https://drive.google.com/file/d/1B9Rey8nteoXScVRx4UXi3N0kJDj8r3uN/view?usp=sharing 
